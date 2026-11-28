@@ -1,0 +1,276 @@
+{
+ "slug": "u-mang-the-printer-finally-answers-8fbf0907",
+ "verdict": "ITERASI LAGI",
+ "win_rate": 0.0,
+ "n_calls": 6,
+ "total_tokens": 10010,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "OLD",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B feels more like a direct, defiant comeback to the physical act of hitting."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "The reversal of the human being the 'malfunction' is a clever, immediate joke."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "The specific mention of 2,048 kilobytes captures the literal, outdated nature of a printer perfectly."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B is shorter and punchier, though both technically use more than one sentence."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "The 'error log' angle is a fresh way to frame the printer's perspective."
+       }
+      ],
+      "reason": "Entry B is funnier and more concise, providing a clever punchline that identifies the user as the problem. While Entry A has a great machine-like tone, Entry B functions better as a sharp office comeback.",
+      "tokens": 2173
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "OLD",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries directly address the physical impact and the printer's internal state."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A has a clear, immediate punchline, while B is more poetic and dramatic."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's use of 'error log' and 'malfunction' feels more like a passive-aggressive office machine."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A is punchier and lands the joke faster than the three-sentence structure of B."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "The specific memory count in B is a fresh, literal detail, though less effective as a joke."
+       }
+      ],
+      "reason": "Entry A is significantly funnier and more punchy, delivering a classic passive-aggressive comeback that fits the persona of a frustrated office printer.",
+      "tokens": 1589
+     }
+    ],
+    "avg_margin": -2.5,
+    "winner": "OLD",
+    "n_calls": 2,
+    "total_tokens": 3762
+   }
+  ],
+  [
+   "REF-cand2-pages",
+   {
+    "x": "NEW",
+    "y": "REF-cand2-pages",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-cand2-pages"
+      ],
+      "winner": "REF-cand2-pages",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B addresses the 'hitting' and 'fixing' aspect more directly with its tally."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "The specific count of 41 thumps versus zero fixes provides a much stronger punchline."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "The use of page counts and jam logs perfectly captures the flat, literal logic of a machine."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries are concise and land immediately without external context."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "The 'thump counter' is a fresher concept than the 'memory' metaphor in A."
+       }
+      ],
+      "reason": "Entry B is significantly funnier and better captures the passive-aggressive, data-driven voice of an office printer keeping score of its abuse.",
+      "tokens": 1416
+     },
+     {
+      "order": [
+       "REF-cand2-pages",
+       "NEW"
+      ],
+      "winner": "REF-cand2-pages",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries successfully adopt the persona of a mistreated printer."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "The contrast between 3 actual jams and 41 human 'thumps' provides a clear, funny punchline."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "The specific page count and thump tally perfectly capture the literal, passive-aggressive logic of a machine."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both are concise and land immediately without external context."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "The idea of a printer keeping a tally of human failures vs. its own is a fresh take."
+       }
+      ],
+      "reason": "Entry A wins because it uses the machine's literal nature to create a genuine joke, contrasting its high performance with the human's irrational aggression.",
+      "tokens": 1354
+     }
+    ],
+    "avg_margin": -3.0,
+    "winner": "REF-cand2-pages",
+    "n_calls": 2,
+    "total_tokens": 2770
+   }
+  ],
+  [
+   "REF-cand1-error",
+   {
+    "x": "NEW",
+    "y": "REF-cand1-error",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-cand1-error"
+      ],
+      "winner": "REF-cand1-error",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries effectively address the user's physical or technical interaction with the machine."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "The 'jammed' pun is a clever, immediate joke that lands much harder than Entry A's dramatic tone."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "The use of an error code and specific sheet count captures the literal, passive-aggressive machine logic perfectly."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries are concise and require no external context to understand."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B offers a fresh perspective on the 'paper jam' trope by turning the concept back on the human."
+       }
+      ],
+      "reason": "Entry B is significantly funnier, using a clever pun on the word 'jammed' to deliver a punchline that feels both literal and passive-aggressive.",
+      "tokens": 1420
+     },
+     {
+      "order": [
+       "REF-cand1-error",
+       "NEW"
+      ],
+      "winner": "REF-cand1-error",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A directly incorporates the error code and the 'jam' context mentioned in the prompt."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A has a clear punchline and clever wordplay, whereas B is more of a dramatic statement."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A perfectly captures the 'literal logic' of counting every sheet it has ever fed."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries are punchy, self-contained, and land immediately."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B avoids the common 'paper jam' trope, making it slightly fresher in concept."
+       }
+      ],
+      "reason": "Entry A is significantly funnier and better embodies the specific 'printer logic' of counting sheets described in the criteria, whereas Entry B feels more like a generic sci-fi threat.",
+      "tokens": 2058
+     }
+    ],
+    "avg_margin": -3.0,
+    "winner": "REF-cand1-error",
+    "n_calls": 2,
+    "total_tokens": 3478
+   }
+  ]
+ ]
+}
